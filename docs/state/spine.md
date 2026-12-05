@@ -2491,7 +2491,8 @@ streams**, yuv420p. md5: v1 `42b8a387…` (4,926,657 B), v2 `2259ce54…` (5,115
 
 ### Rubric verdict
 v1 / v2 / v3 scores (0–10): evidence 8/9/9 · clarity 6/8/9 · reproducibility 9/9/9 · motion
-7/6/8 · captions 9/7/9 · claims 9/9/9. **v3 is Pareto-dominant (≥ both on all six, > on five).**
+7/6/8 · captions 9/7/9 · claims 9/9/9. **v3 is Pareto-dominant: never below either ancestor on
+any of the six (beats v1 on evidence/clarity/motion, v2 on clarity/motion/captions).**
 Projected on the 65 video-touched points: **v3 57.1 (87.8 %)** > v2 49.2 (75.7 %) > v1 45.9
 (70.6 %). Weighting cannot reorder first place.
 

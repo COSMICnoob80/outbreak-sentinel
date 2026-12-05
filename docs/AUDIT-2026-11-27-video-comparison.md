@@ -5,8 +5,9 @@
 **Question (operator):** v1 was judged superior in animations, transitions, flow, size and
 magnification; v2 superior in UI (console-mirrored, Inter); v3 was built to merge both. **Which
 cut is the better pitch?**
-**Answer up front:** **v3.** It is Pareto-dominant — it scores at least as high as both
-ancestors on every rubric-relevant criterion and strictly higher on five of six. No reasonable
+**Answer up front:** **v3.** It is Pareto-dominant — never lower than either ancestor on any
+rubric-relevant criterion. It beats v1 on evidence, clarity and motion, beats v2 on clarity,
+motion and captions, and ties both on reproducibility and claim accuracy. No reasonable
 weighting can rank v1 or v2 above it.
 
 **Method constraint (post-OOM):** motion was measured **streaming** with ffmpeg CLI filters
@@ -192,8 +193,9 @@ Technical quality **35**, Integration quality **5**, Reproducibility/demo **5**,
 | Caption legibility | 9 | 7 | **9** | 29 px v1/v3 vs 25 px v2 |
 | Claim accuracy (§5) | 9 | 9 | 9 | testnet stated on every frame; `mocked False` |
 
-**v3 ≥ both ancestors on all six; strictly greater on five.** That is a Pareto dominance, so
-the ranking does not depend on the weighting.
+**v3 is never below either ancestor on any of the six criteria.** It beats v1 on evidence,
+clarity and motion; it beats v2 on clarity, motion and captions; it ties both on reproducibility
+and claim accuracy. That is Pareto dominance, so the ranking does not depend on the weighting.
 
 Weighted projection (video-touched weights only, 65 pts):
 `TQ 35 = 0.6·clarity + 0.4·motion`; `INT 5 = evidence`; `REP 5 = reproducibility`;
