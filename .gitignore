@@ -19,3 +19,6 @@ history/alerts.jsonl
 !history/.gitkeep
 .render-env.txt
 .beat/
+.handoff/
+.commandcode/
+dist-web/
