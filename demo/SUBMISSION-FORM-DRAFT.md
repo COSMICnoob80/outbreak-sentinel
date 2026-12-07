@@ -65,7 +65,7 @@ state/settlements.jsonl.)
 - Another disease's outbreak is never a card's evidence (disease-term gate;
   tests/test_disease_evidence.py, 193 lines).
 - No synthetic sources anywhere; every card cites its real headlines.
-- Suite: 125 passing tests; receipts dedupe by stable card identity.
+- Suite: 131 passing tests, 1 skipped (the skipped one needs a live-provider API key); receipts dedupe by stable card identity.
 
 **Repo:** https://github.com/COSMICnoob80/outbreak-sentinel
 **GitHub username:** COSMICnoob80 (bounty repo starred from this account)

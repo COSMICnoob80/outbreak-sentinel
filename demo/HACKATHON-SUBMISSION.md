@@ -39,7 +39,7 @@ env -u PYTHONPATH .venv/bin/python -m uvicorn app:app --host 127.0.0.1 --port 80
 | 25% | Commercial viability | `pitch/COMMERCIAL-SUMMARY.md` — buyer, what it replaces, unit economics (~$0.01 of Telegraph miner cost per paid assessment; free RSS + Open-Meteo signals), >90% gross-margin target |
 | 10% | Adoption | self-serve surface (`/telegraph/assess`), public ledger (`/telegraph/ledger`), machine-readable API (`/risk`, `/telegraph/risk`) |
 | 5% | Integration | Telegraph REST seam (miner discovery, ask, 402), our own FastAPI service, Render deploy, PWA console |
-| 5% | Reproducibility | `env -u PYTHONPATH .venv/bin/python -m pytest -q` → 125 passed; `render.yaml` blueprint in-repo; run command above; `demo/outbreak-sentinel-demo.mp4` rebuilds from captured live responses |
+| 5% | Reproducibility | `env -u PYTHONPATH .venv/bin/python -m pytest -q` → 131 passed, 1 skipped (the skipped test needs its own CMDC_API_KEY); `render.yaml` blueprint in-repo; run command above; `demo/outbreak-sentinel-demo-v3.mp4` rebuilds from captured live responses |
 | 20% | Organic growth | dated public updates + an invitation to reproduce; every claim in this doc opens a URL a reviewer can check |
 
 ### Settlement evidence
